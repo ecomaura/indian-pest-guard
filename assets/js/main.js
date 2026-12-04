@@ -1,4 +1,4 @@
-/* Indian Pest Guard — v2.1.0 */
+/* Indian Pest Guard — v2.2.0 */
 (function () {
   "use strict";
   var WA = (window.IPG && window.IPG.wa) || "918108104623";
@@ -50,4 +50,19 @@
       if (!w) location.href = url;
     });
   }
+
+  // home: quick call-back form -> WhatsApp
+  var cb = document.getElementById("callbackForm");
+  if (cb) cb.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var f = cb.elements, err = document.getElementById("cbErr");
+    if (!f.name.value.trim()) { err.hidden = false; err.textContent = "Please enter your name."; f.name.focus(); return; }
+    if (f.phone.value.replace(/\D/g, "").length < 10) { err.hidden = false; err.textContent = "Enter a mobile number with at least 10 digits."; f.phone.focus(); return; }
+    err.hidden = true;
+    var svc = f.service.options[f.service.selectedIndex].text;
+    var msg = "Hi Indian Pest Guard, please call me back.\n\nName: " + f.name.value.trim() + "\nPhone: " + f.phone.value.trim() + "\nService: " + svc;
+    var url = "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
+    var w = window.open(url, "_blank", "noopener");
+    if (!w) location.href = url;
+  });
 })();

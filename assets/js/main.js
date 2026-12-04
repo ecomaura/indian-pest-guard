@@ -1,4 +1,4 @@
-/* Indian Pest Guard — v2.0.0 */
+/* Indian Pest Guard — v2.1.0 */
 (function () {
   "use strict";
   var WA = (window.IPG && window.IPG.wa) || "918108104623";

@@ -1,4 +1,4 @@
-/* Indian Pest Guard — v2.2.0 (mobile-first) */
+/* Indian Pest Guard — v2.3.0 (mobile-first) */
 :root{--navy:#0b1b3a;--navy2:#13264d;--red:#d7202c;--red-d:#b81822;--text:#34405a;--muted:#667189;--line:#e3e7ee;--soft:#f3f5f8;--wa:#25d366;--wa-d:#128c7e;--gold:#f5b301;--r:12px;--bar:64px}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -211,7 +211,7 @@ input::placeholder,textarea::placeholder{color:#97a1b4}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
-/* v2.2.0 home sections */
+/* v2.3.0 home sections */
 .why{background:#fff}
 .why-grid{display:grid;gap:14px}
 .why-c{border:1px solid var(--line);border-radius:12px;padding:20px;background:#fff}
@@ -240,3 +240,6 @@ input::placeholder,textarea::placeholder{color:#97a1b4}
   .faq-in{grid-template-columns:1fr 1.6fr;gap:48px;align-items:start}
   .cb{padding:52px 0}.cb-in{grid-template-columns:1fr 1fr;gap:48px}.cb-f{padding:26px}
 }
+.hero-img img{object-position:62% 58%}
+@media (min-width:900px){.hero-img img{object-position:60% 60%}}
+.ph--hero{padding:0}
